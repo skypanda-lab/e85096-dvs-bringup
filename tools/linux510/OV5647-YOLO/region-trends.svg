@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1156 320" width="1156" height="320" role="img" aria-label="입력 크기별 오검출 프레임 수와 점수 중앙값">
+<rect width="1156" height="320" fill="#08252c"/>
+<g font-family="Deck, Malgun Gothic, sans-serif" text-anchor="middle" fill="#f7f8f4">
+<text x="184" y="31" font-size="25" fill="#60f1ae" font-weight="bold">의자 영역 오검출</text>
+<text x="184" y="62" font-size="17" fill="#bad5d2" font-weight="bold">프레임 수 / 312장</text>
+<path d="M14 265h340" stroke="#7a999b"/>
+<rect x="37" y="108" width="66" height="157" fill="#60f1ae"/>
+<text x="70" y="94" font-size="24" fill="#f7f8f4" font-weight="bold">311장</text>
+<text x="70" y="298" font-size="21" fill="#bad5d2" font-weight="bold">320</text>
+<rect x="151" y="225" width="66" height="40" fill="#60f1ae"/>
+<text x="184" y="211" font-size="24" fill="#f7f8f4" font-weight="bold">78장</text>
+<text x="184" y="298" font-size="21" fill="#bad5d2" font-weight="bold">416</text>
+<rect x="265" y="265" width="66" height="0" fill="#60f1ae"/>
+<text x="298" y="251" font-size="24" fill="#f7f8f4" font-weight="bold">0장</text>
+<text x="298" y="298" font-size="21" fill="#bad5d2" font-weight="bold">640</text>
+<text x="578" y="31" font-size="25" fill="#ffac74" font-weight="bold">손·휴대전화 영역 오검출</text>
+<text x="578" y="62" font-size="17" fill="#bad5d2" font-weight="bold">프레임 수 / 312장</text>
+<path d="M381 8v297" stroke="#39575c"/>
+<path d="M408 265h340" stroke="#7a999b"/>
+<rect x="431" y="111" width="66" height="154" fill="#ffac74"/>
+<text x="464" y="97" font-size="24" fill="#f7f8f4" font-weight="bold">305장</text>
+<text x="464" y="298" font-size="21" fill="#bad5d2" font-weight="bold">320</text>
+<rect x="545" y="214" width="66" height="51" fill="#ffac74"/>
+<text x="578" y="200" font-size="24" fill="#f7f8f4" font-weight="bold">100장</text>
+<text x="578" y="298" font-size="21" fill="#bad5d2" font-weight="bold">416</text>
+<rect x="659" y="127" width="66" height="138" fill="#ffac74"/>
+<text x="692" y="113" font-size="24" fill="#f7f8f4" font-weight="bold">272장</text>
+<text x="692" y="298" font-size="21" fill="#bad5d2" font-weight="bold">640</text>
+<text x="972" y="31" font-size="25" fill="#ffcb90" font-weight="bold">손·휴대전화 영역 점수</text>
+<text x="972" y="62" font-size="17" fill="#bad5d2" font-weight="bold">검출된 상자의 신뢰도 중앙값</text>
+<path d="M775 8v297" stroke="#39575c"/>
+<path d="M802 265h340" stroke="#7a999b"/>
+<circle cx="858" cy="130" r="7" fill="#ffcb90"/>
+<text x="858" y="116" font-size="24" fill="#f7f8f4" font-weight="bold">0.428</text>
+<text x="858" y="298" font-size="21" fill="#bad5d2" font-weight="bold">320</text>
+<circle cx="972" cy="177" r="7" fill="#ffcb90"/>
+<text x="972" y="163" font-size="24" fill="#f7f8f4" font-weight="bold">0.277</text>
+<text x="972" y="298" font-size="21" fill="#bad5d2" font-weight="bold">416</text>
+<circle cx="1086" cy="150" r="7" fill="#ffcb90"/>
+<text x="1086" y="136" font-size="24" fill="#f7f8f4" font-weight="bold">0.364</text>
+<text x="1086" y="298" font-size="21" fill="#bad5d2" font-weight="bold">640</text>
+<polyline points="858,130 972,177 1086,150" fill="none" stroke="#ffcb90" stroke-width="4"/>
+<path d="M802 186h340" stroke="#adc8c7" stroke-dasharray="6 6"/>
+<text x="972" y="216" font-size="17" fill="#bad5d2" font-weight="bold">검출 기준 0.25</text>
+</g></svg>
